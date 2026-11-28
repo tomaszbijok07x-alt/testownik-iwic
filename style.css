@@ -13,3 +13,12 @@ body.light{color-scheme:light;--bg:#f5f6f0;--panel:#fff;--raised:#edf1e7;--line:
 
 .hero h1{font-size:40px}.exam-fields{display:grid;grid-template-columns:1fr 1fr auto;align-items:end;gap:16px}.exam-fields label{font-size:13px;color:var(--muted)}.exam-fields input,.exam-fields select{display:block;margin-top:7px}.exam-timer{position:sticky;top:8px;z-index:4;width:max-content;margin:18px 0 12px auto;padding:10px 18px;border:1px solid var(--line);border-radius:10px;background:var(--raised);font-size:20px;font-variant-numeric:tabular-nums;font-weight:700}.exam-timer.urgent{background:var(--wrong-bg);color:var(--bad);border-color:var(--bad)}.exam-result-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0}.exam-result-grid strong{display:block;font-size:24px}.exam-result-grid span{font-size:12px;color:var(--muted)}.exam-result-head{display:flex;align-items:center;justify-content:space-between;gap:16px}.exam-result-head h2{margin:0}.exam-meta{font-size:13px;color:var(--muted);margin:10px 0 0}.exam-config{margin-bottom:28px}
 @media(max-width:640px){.hero h1{font-size:28px}.exam-fields{grid-template-columns:1fr 1fr}.exam-fields button{grid-column:1/-1}.exam-result-grid{grid-template-columns:1fr 1fr}.exam-result-head{align-items:flex-start}.exam-result-head h2{font-size:17px}.exam-timer{font-size:17px}}
+
+/* Option scoring and visible quiz actions. */
+.scoring-rules p{font-size:1rem;line-height:1.6;margin-bottom:10px}.scoring-rules p:last-child{margin-bottom:0}
+.quiz-scoring{font-size:14px;line-height:1.45;color:var(--muted);margin:8px 0}
+.quiz-controls{gap:8px}.quiz-controls>button{width:auto;min-width:0;flex:2}.quiz-controls>#skip{flex:1}.quiz-controls>#next{flex:1}
+.result-points{font-size:28px;font-weight:700;margin:8px 0 16px;font-variant-numeric:tabular-nums}
+.result-numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.result-numbers>div{min-width:0}.result-numbers span{overflow-wrap:anywhere}
+.exam-result-grid>div{min-width:0}.exam-result-grid strong{overflow-wrap:anywhere}
+@media(max-width:640px){body.quiz-active .quiz-scoring{font-size:14px;line-height:1.4;margin:7px 0}body.quiz-active .quiz-controls>button{width:auto}.result-points{font-size:25px}.scoring-rules{padding:18px}.scoring-rules h2{font-size:21px}}

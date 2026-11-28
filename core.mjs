@@ -1,5 +1,45 @@
 export const STORAGE_KEY = 'iwi-mobile-v1';
 export const PASS_THRESHOLD = 71;
+export const SCORING_VERSION = 'options-v1';
+
+export function scoreAnswer(question, selected = []) {
+  if (!Array.isArray(selected) || selected.some(i => !Number.isInteger(i) || i < 0 || i >= question.a.length)) {
+    throw new Error('Nieprawidłowy wybór odpowiedzi.');
+  }
+  const choices = [...new Set(selected)];
+  const optionCorrect = choices.filter(i => question.k.includes(i)).length;
+  const optionMissed = question.k.length - optionCorrect;
+  const optionWrong = choices.length - optionCorrect;
+  return {optionCorrect, optionMissed, optionWrong,
+    points: 2 * optionCorrect - optionMissed - optionWrong,
+    maxPoints: 2 * question.k.length, unanswered: choices.length === 0,
+    ok: optionMissed === 0 && optionWrong === 0};
+}
+
+export function pointsResult(points, maxPoints) {
+  return {points, maxPoints, percent: maxPoints ? points / maxPoints * 100 : 0,
+    passed: maxPoints > 0 && points * 100 >= maxPoints * PASS_THRESHOLD,
+    required: Math.ceil(maxPoints * PASS_THRESHOLD / 100)};
+}
+
+export function scoreSession(pool, responses = []) {
+  const ids = new Set(pool.map(q => q.id)), byId = new Map();
+  for (const response of responses) {
+    if (!ids.has(response.id) || byId.has(response.id)) throw new Error('Nieprawidłowe odpowiedzi sesji.');
+    byId.set(response.id, response);
+  }
+  const sum = {points: 0, maxPoints: 0, optionCorrect: 0, optionMissed: 0, optionWrong: 0, correct: 0, unanswered: 0, total: pool.length};
+  for (const q of pool) {
+    const score = scoreAnswer(q, byId.get(q.id)?.selected || []);
+    for (const field of ['points', 'maxPoints', 'optionCorrect', 'optionMissed', 'optionWrong']) sum[field] += score[field];
+    sum.correct += Number(score.ok); sum.unanswered += Number(score.unanswered);
+  }
+  return {...sum, wrong: sum.total - sum.correct - sum.unanswered, ...pointsResult(sum.points, sum.maxPoints)};
+}
+
+export function historyResult(record) {
+  return record.scoring === SCORING_VERSION ? pointsResult(record.points, record.maxPoints) : resultFor(record.correct, record.total);
+}
 
 export function topicFor(id, topics) {
   return topics.find(t => t.ranges.some(([lo, hi]) => id >= lo && id <= hi)) || null;
@@ -79,8 +119,24 @@ export function validateSaved(value) {
         !Number.isFinite(Date.parse(h.date)) || !['learn', 'exam', 'smart', 'wrong', 'all', 'quick'].includes(h.mode)) {
       throw new Error('Kopia zawiera nieprawidłową historię testów.');
     }
-    const r = resultFor(h.correct, h.total);
+    const scoring = h.scoring === undefined ? 'legacy' : h.scoring;
+    if (!['legacy', SCORING_VERSION].includes(scoring)) throw new Error('Nieznana punktacja w kopii postępów.');
+    const extra = {scoring};
+    if (scoring === SCORING_VERSION) {
+      if (!Number.isSafeInteger(h.points) || !natural(h.maxPoints) || !h.maxPoints ||
+          ![h.optionCorrect, h.optionMissed, h.optionWrong].every(natural) ||
+          h.maxPoints !== 2 * (h.optionCorrect + h.optionMissed) ||
+          h.points !== 2 * h.optionCorrect - h.optionMissed - h.optionWrong ||
+          h.optionCorrect + h.optionMissed < h.total || h.correct > h.optionCorrect ||
+          (natural(h.unanswered) && h.unanswered > h.optionMissed)) {
+        throw new Error('Kopia zawiera nieprawidłową punktację.');
+      }
+      Object.assign(extra, {points: h.points, maxPoints: h.maxPoints, optionCorrect: h.optionCorrect,
+        optionMissed: h.optionMissed, optionWrong: h.optionWrong});
+    }
+    const r = historyResult({...h, scoring});
     return {date: h.date, mode: h.mode, correct: h.correct, total: h.total,
+      ...extra,
       percent: r.percent, passed: r.passed, unanswered: natural(h.unanswered) && h.unanswered <= h.total - h.correct ? h.unanswered : 0,
       durationSeconds: natural(h.durationSeconds) ? h.durationSeconds : null,
       timeLimitMinutes: [30,60,90,120].includes(h.timeLimitMinutes) ? h.timeLimitMinutes : null,

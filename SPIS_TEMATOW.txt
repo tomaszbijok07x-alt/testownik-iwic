@@ -1,9 +1,9 @@
 SPIS TEMATÓW TESTOWNIKA IWI-C + E
-Wersja 1.9.6 [pewne]
-Zachowano dotychczasowe tematy. Liczby przeliczono z aktualnej bazy.
+Wersja 1.10.0 [pewne]
+Dotychczasowe zakresy. Liczby przeliczone z aktualnej bazy.
 
 baza_testownika_1_227+1132_1209 Ogólne Pytania
-Pytania: od 1 do 227, od 1132 do 1209. Liczba w aplikacji: 280 [pewne].
+Pytania: od 1 do 227, od 1132 do 1209. Liczba w aplikacji: 279 [pewne].
 
 baza_testownika_T1_0_985_1003 Technologia i urządzenia spawalnicze
 Pytania: od 985 do 1003. Liczba w aplikacji: 19 [pewne].

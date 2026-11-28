@@ -1,4 +1,4 @@
-const CACHE = 'iwi-c-e-github-1-9-6-24b895078819';
+const CACHE = 'iwi-c-e-github-1-10-0-c714822c9ec6';
 const FILES = ['./index.html', './style.css', './mobile.css', './app.js', './core.mjs', './questions.json', './topics.json', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 const urls = FILES.map(path => new URL(path, self.registration.scope).href);
 self.addEventListener('install', event => {
@@ -22,6 +22,9 @@ self.addEventListener('activate', event => {
 self.addEventListener('fetch', event => {
   const request = event.request, url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== self.location.origin) return;
+  const entryPath = new URL('./index.html', self.registration.scope).pathname;
+  const rootPath = new URL(self.registration.scope).pathname;
+  if (request.mode === 'navigate' && url.pathname !== entryPath && url.pathname !== rootPath) return;
   if (request.mode === 'navigate') {
     event.respondWith((async () => {
       // The cached shell and its versioned files form one complete release.
