@@ -22,3 +22,5 @@ body.light{color-scheme:light;--bg:#f5f6f0;--panel:#fff;--raised:#edf1e7;--line:
 .result-numbers{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.result-numbers>div{min-width:0}.result-numbers span{overflow-wrap:anywhere}
 .exam-result-grid>div{min-width:0}.exam-result-grid strong{overflow-wrap:anywhere}
 @media(max-width:640px){body.quiz-active .quiz-scoring{font-size:14px;line-height:1.4;margin:7px 0}body.quiz-active .quiz-controls>button{width:auto}.result-points{font-size:25px}.scoring-rules{padding:18px}.scoring-rules h2{font-size:21px}}
+
+.exam-config .exam-note{font-size:12px;line-height:1.6;margin:12px 0 0;max-width:100%;overflow-wrap:anywhere}

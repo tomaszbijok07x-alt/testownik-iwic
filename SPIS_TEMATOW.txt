@@ -1,5 +1,5 @@
 SPIS TEMATÓW TESTOWNIKA IWI-C + E
-Wersja 1.10.0 [pewne]
+Wersja 1.10.2 [pewne]
 Dotychczasowe zakresy. Liczby przeliczone z aktualnej bazy.
 
 baza_testownika_1_227+1132_1209 Ogólne Pytania
