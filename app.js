@@ -1,4 +1,4 @@
-import {STORAGE_KEY, filterQuestions, topicFor, shuffle, weightedPractice, resultFor, emptySaved, validateSaved, remainingSeconds, examSettings, SCORING_VERSION, scoreAnswer, scoreSession, historyResult} from './core.mjs';
+import {STORAGE_KEY, PASS_THRESHOLD, filterQuestions, topicFor, shuffle, weightedPractice, resultFor, emptySaved, validateSaved, remainingSeconds, examSettings, SCORING_VERSION, scoreAnswer, scoreSession, historyResult} from './core.mjs';
 
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => {
@@ -260,7 +260,7 @@ function finish(interrupted, timedOut = false) {
   status.className = 'status' + (interrupted || s.mode === 'quick' ? '' : r.passed ? ' pass' : ' fail');
   status.textContent = interrupted ? 'Wynik częściowy z zapisanych odpowiedzi. Sesja nie otrzymuje oceny zaliczenia i nie trafia do historii ukończonych testów.' :
     s.mode === 'quick' ? 'Wynik służy do nauki. Szybkie serie nie mają progu zaliczenia.' :
-    `${r.passed ? '✓ Test zaliczony.' : '✗ Test niezaliczony.'} Próg: 71% maksymalnej liczby punktów. Wymagane: ${r.required} z ${r.maxPoints} pkt.`;
+    `${r.passed ? '✓ Test zaliczony.' : '✗ Test niezaliczony.'} Próg: ${PASS_THRESHOLD}% maksymalnej liczby punktów. Wymagane: ${r.required} z ${r.maxPoints} pkt.`;
   if (!interrupted) {
     saved.history.unshift({date: new Date().toISOString(), mode: s.mode, correct: r.correct, total: r.total,
       scoring: SCORING_VERSION, points: r.points, maxPoints: r.maxPoints, optionCorrect: r.optionCorrect,
@@ -318,7 +318,7 @@ function renderStats() {
   const last = exams[0], readiness = $('readiness');
   const result = last ? historyResult(last) : null;
   readiness.className = 'status' + (last ? result.passed ? ' pass' : ' fail' : '');
-  readiness.textContent = last ? `Ostatni egzamin: ${percent(result.percent)}${last.scoring === SCORING_VERSION ? `, ${pointText(last.points)} / ${last.maxPoints} pkt` : ' (poprzednie zasady)'}. ${result.passed ? 'Próg 71% osiągnięty.' : 'Cel: minimum 71%.'} Zakres: ${last.scope || 'Cała baza'}.` : 'Ukończ egzamin, aby zobaczyć ocenę punktową.';
+  readiness.textContent = last ? `Ostatni egzamin: ${percent(result.percent)}${last.scoring === SCORING_VERSION ? `, ${pointText(last.points)} / ${last.maxPoints} pkt` : ' (poprzednie zasady)'}. ${result.passed ? `Próg ${PASS_THRESHOLD}% osiągnięty.` : `Cel: minimum ${PASS_THRESHOLD}%.`} Zakres: ${last.scope || 'Cała baza'}.` : 'Ukończ egzamin, aby zobaczyć ocenę punktową.';
   const holder = $('history'); holder.replaceChildren();
   if (!saved.history.length) holder.append(el('p', 'muted small', 'Pierwszy ukończony test pojawi się tutaj.'));
   for (const h of saved.history) {

@@ -20,7 +20,7 @@
   <main>
     <div id="loading" class="panel">Wczytywanie Twojej bazy pytań…</div>
     <section id="workspace" hidden>
-      <div class="eyebrow"><span class="live-dot"></span><span id="offlineStatus" role="status">Przygotowywanie trybu offline</span><span class="version">WERSJA 1.10.2</span></div>
+      <div class="eyebrow"><span class="live-dot"></span><span id="offlineStatus" role="status">Przygotowywanie trybu offline</span><span class="version">WERSJA 1.10.3</span></div>
       <nav class="tabs" aria-label="Nawigacja główna">
         <a href="#start" data-tab="start">Nauka</a><a href="#tematy" data-tab="tematy">Tematy</a><a href="#wyniki" data-tab="wyniki">Wyniki</a>
       </nav>
@@ -31,7 +31,7 @@
           <div class="hero-count"><div class="count-mark" aria-hidden="true">✳</div><strong id="dbCount">1118</strong><span>pytań w Twojej bazie</span><div class="count-footer"><span>Treść zachowana</span><span>✓</span></div></div>
         </div>
 
-        <section class="panel scoring-rules" aria-labelledby="scoringTitle"><h2 id="scoringTitle">Zasady punktacji</h2><p>Punktacja za każdą odpowiedź wynosi: <strong>+2 pkt</strong> za prawidłową odpowiedź, <strong>−1 pkt</strong> za błędną odpowiedź lub brak odpowiedzi.</p><p>Próg zaliczenia: <strong>71% maksymalnej liczby punktów</strong>.</p></section>
+        <section class="panel scoring-rules" aria-labelledby="scoringTitle"><h2 id="scoringTitle">Zasady punktacji</h2><p>Punktacja za każdą odpowiedź wynosi: <strong>+2 pkt</strong> za prawidłową odpowiedź, <strong>−1 pkt</strong> za błędną odpowiedź lub brak odpowiedzi.</p></section>
         <section class="panel exam-config" id="examConfig" aria-labelledby="examTitle">
           <h2 id="examTitle">Egzamin z całej bazy</h2>
           <p class="muted small">Ustaw liczbę pytań i czas.</p>
@@ -50,7 +50,7 @@
           <button class="practice-card" id="startSmart"><span class="card-icon" aria-hidden="true">◎</span><strong>Inteligentne powtórki</strong><span class="muted small">Wróć do trudniejszych i dawno niewidzianych pytań.</span><span class="card-link">Rozpocznij naukę ↗</span></button>
           <button class="practice-card" id="startWrong"><span class="card-icon" aria-hidden="true">↺</span><strong>Powtórz błędy</strong><span class="muted small">Popracuj nad pytaniami, które sprawiły Ci trudność.</span><span class="card-link">Powtórz pytania ↗</span></button>
         </div>
-        <div class="overview"><div><span class="muted">PRÓG PUNKTOWY</span><strong>71<span>%</span></strong></div><div><span class="muted">UKOŃCZONE EGZAMINY</span><strong id="homeExams">0</strong></div><div><span class="muted">DO POWTÓRKI</span><strong id="homeWrong">0</strong></div></div>
+        <div class="overview"><div><span class="muted">PRÓG PUNKTOWY</span><strong>70<span>%</span></strong></div><div><span class="muted">UKOŃCZONE EGZAMINY</span><strong id="homeExams">0</strong></div><div><span class="muted">DO POWTÓRKI</span><strong id="homeWrong">0</strong></div></div>
       </section>
 
       <section id="topicsView" class="view" hidden>
@@ -68,7 +68,7 @@
             <div class="range-fields"><label>Od numeru<input id="from" type="number" min="1" max="1209" value="1" inputmode="numeric"></label><label>Do numeru<input id="to" type="number" min="1" max="1209" value="1209" inputmode="numeric"></label></div>
             <label>Liczba pytań<select id="limit" aria-label="Liczba pytań"><option value="5">5 pytań</option><option value="10">10 pytań</option><option value="20">20 pytań</option><option value="30" selected>30 pytań</option><option value="50">50 pytań</option><option value="100">100 pytań</option><option value="all">Wszystkie z wyboru</option></select></label>
             <label>Tryb sesji<select id="sessionMode" aria-label="Tryb sesji"><option value="learn">Nauka z informacją po odpowiedzi</option><option value="exam">Egzamin z wynikiem na końcu</option><option value="all">Wszystkie po kolei</option><option value="smart">Inteligentne powtórki</option><option value="wrong">Powtórz błędy</option></select></label>
-            <p id="selectionError" class="error small" role="alert"></p><button id="startSelection" class="primary full">Uruchom test <span aria-hidden="true">↗</span></button><p class="muted small">Liczba pytań jest ograniczona do dostępnej puli. Próg zaliczenia: 71% możliwych punktów. W trybie egzaminu zobaczysz odpowiedzi dopiero po zakończeniu.</p>
+            <p id="selectionError" class="error small" role="alert"></p><button id="startSelection" class="primary full">Uruchom test <span aria-hidden="true">↗</span></button><p class="muted small">Liczba pytań jest ograniczona do dostępnej puli. Próg zaliczenia: 70% możliwych punktów. W trybie egzaminu zobaczysz odpowiedzi dopiero po zakończeniu.</p>
           </aside>
         </div>
       </section>

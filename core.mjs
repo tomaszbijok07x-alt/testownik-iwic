@@ -1,5 +1,5 @@
 export const STORAGE_KEY = 'iwi-mobile-v1';
-export const PASS_THRESHOLD = 71;
+export const PASS_THRESHOLD = 70;
 export const SCORING_VERSION = 'options-v1';
 
 export function scoreAnswer(question, selected = []) {
