@@ -1,4 +1,4 @@
-const CACHE = 'iwi-c-e-github-1-10-3-d13f75c7cb53';
+const CACHE = 'iwi-c-e-github-2-0-65f87ebd3885';
 const FILES = ['./index.html', './style.css', './mobile.css', './app.js', './core.mjs', './questions.json', './topics.json', './manifest.webmanifest', './icon.svg', './icon-192.png', './icon-512.png'];
 const urls = FILES.map(path => new URL(path, self.registration.scope).href);
 self.addEventListener('install', event => {

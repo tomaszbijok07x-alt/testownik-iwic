@@ -1,135 +1,181 @@
 SPIS TEMATÓW TESTOWNIKA IWI-C + E
-Wersja 1.10.2 [pewne]
-Dotychczasowe zakresy. Liczby przeliczone z aktualnej bazy.
+Wersja bazy 2.0 [pewne]
+Źródło: foldery z paczki „Testownik IWI (2).zip”.
+Łącznie: 1132 pytania i 44 zestawy [pewne].
+Każde pytanie jest przypisane do jednego zestawu. Folder „baza” zawiera wspólną bazę, nie jest dodatkowym tematem.
 
-baza_testownika_1_227+1132_1209 Ogólne Pytania
-Pytania: od 1 do 227, od 1132 do 1209. Liczba w aplikacji: 279 [pewne].
+T1.0 · Technologia i urządzenia spawalnicze
+Pytania: od 1 do 17. Liczba w aplikacji: 17 [pewne].
+Folder źródłowy: 0001-0017__T1.0__Technologia i urządzenia spawalnicze
 
-baza_testownika_T1_0_985_1003 Technologia i urządzenia spawalnicze
-Pytania: od 985 do 1003. Liczba w aplikacji: 19 [pewne].
+T1.1 · Wprowadzenie do spawalnictwa
+Pytania: od 18 do 37. Liczba w aplikacji: 20 [pewne].
+Folder źródłowy: 0018-0037__T1.1__Wprowadzenie do spawalnictwa
 
-baza_testownika_T1_1_228_245 Wprowadzenie do spawalnictwa
-Pytania: od 228 do 245. Liczba w aplikacji: 17 [pewne].
+T1.2 · Spawanie gazowe
+Pytania: od 38 do 71. Liczba w aplikacji: 34 [pewne].
+Folder źródłowy: 0038-0071__T1.2__Spawanie gazowe
 
-baza_testownika_T1_2_246_282 Spawanie gazowe
-Pytania: od 246 do 282. Liczba w aplikacji: 36 [pewne].
+T1.3 · Specjalne procesy tlenowe
+Pytania: od 72 do 80. Liczba w aplikacji: 9 [pewne].
+Folder źródłowy: 0072-0080__T1.3__Specjalne procesy tlenowe
 
-baza_testownika_T1_3_283_293 Specjalne procesy tlenowe
-Pytania: od 283 do 293. Liczba w aplikacji: 11 [pewne].
+T1.4 · Podstawy elektrotechniki
+Pytania: od 81 do 89. Liczba w aplikacji: 9 [pewne].
+Folder źródłowy: 0081-0089__T1.4__Podstawy elektrotechniki
 
-baza_testownika_T1_4_294_337 Podstawy elektrotechniki (skrócony)
-Pytania: od 294 do 337. Liczba w aplikacji: 9 [pewne].
+T1.7 · Wprowadzenie do spawania łukowego w osłonach gazowych
+Pytania: od 90 do 107. Liczba w aplikacji: 18 [pewne].
+Folder źródłowy: 0090-0107__T1.7__Wprowadzenie do spawania łukowego w osłonach gazowych
 
-baza_testownika_T1_7_574_593 Wprowadzenie do spawania łukowego w osłonach gazowych
-Pytania: od 574 do 593. Liczba w aplikacji: 20 [pewne].
+T1.8 · Spawanie metodą TIG
+Pytania: od 108 do 129. Liczba w aplikacji: 22 [pewne].
+Folder źródłowy: 0108-0129__T1.8__Spawanie metodą TIG
 
-baza_testownika_T1_8_342_364 Spawanie metodą TIG
-Pytania: od 342 do 364. Liczba w aplikacji: 23 [pewne].
+T1.9 · Spawanie metodą MIG/MAG
+Pytania: od 130 do 151. Liczba w aplikacji: 22 [pewne].
+Folder źródłowy: 0130-0151__T1.9__Spawanie metodą MIG/MAG
 
-baza_testownika_T1_9_397_416 Spawanie metodą MIG/MAG
-Pytania: od 397 do 416. Liczba w aplikacji: 20 [pewne].
+T1.10 · Spawanie łukowe elektrodą otuloną
+Pytania: od 152 do 175. Liczba w aplikacji: 24 [pewne].
+Folder źródłowy: 0152-0175__T1.10__Spawanie łukowe elektrodą otuloną
 
-baza_testownika_T1_10_482_507 Spawanie łukowe elektrodą otuloną
-Pytania: od 482 do 507. Liczba w aplikacji: 25 [pewne].
+T1.11 · Spawanie łukiem krytym
+Pytania: od 176 do 195. Liczba w aplikacji: 20 [pewne].
+Folder źródłowy: 0176-0195__T1.11__Spawanie łukiem krytym
 
-baza_testownika_T1_11_365_384 Spawanie łukiem krytym
-Pytania: od 365 do 384. Liczba w aplikacji: 20 [pewne].
+T1.12 · Zgrzewanie oporowe
+Pytania: od 196 do 228. Liczba w aplikacji: 33 [pewne].
+Folder źródłowy: 0196-0228__T1.12__Zgrzewanie oporowe
 
-baza_testownika_T1_12_539_573 Zgrzewanie oporowe
-Pytania: od 539 do 573. Liczba w aplikacji: 35 [pewne].
+T1.13 · Inne rodzaje procesów spawalniczych
+Pytania: od 229 do 239. Liczba w aplikacji: 11 [pewne].
+Folder źródłowy: 0229-0239__T1.13__Inne rodzaje procesów spawalniczych
 
-baza_testownika_T1_13_598_612 Inne rodzaje procesów spawalniczych
-Pytania: od 598 do 612. Liczba w aplikacji: 15 [pewne].
+T1.14 · Cięcie i przygotowanie brzegów
+Pytania: od 240 do 269. Liczba w aplikacji: 30 [pewne].
+Folder źródłowy: 0240-0269__T1.14__Cięcie i przygotowanie brzegów
 
-baza_testownika_T1_14_745_778 Cięcie i inne procesy przygotowania brzegów
-Pytania: od 745 do 778. Liczba w aplikacji: 32 [pewne].
+T1.15 · Obróbka powierzchniowa, napawanie i natryskiwanie
+Pytania: od 270 do 288. Liczba w aplikacji: 19 [pewne].
+Folder źródłowy: 0270-0288__T1.15__Obróbka powierzchniowa, napawanie i natryskiwanie
 
-baza_testownika_T1_15_458_477 Obróbka powierzchniowa (napawanie, natryskiwanie)
-Pytania: od 458 do 477. Liczba w aplikacji: 20 [pewne].
+T1.17 · Lutowanie twarde i miękkie
+Pytania: od 289 do 322. Liczba w aplikacji: 34 [pewne].
+Folder źródłowy: 0289-0322__T1.17__Lutowanie twarde i miękkie
 
-baza_testownika_T1_17_417_453 Lutowanie twarde i miękkie
-Pytania: od 417 do 453. Liczba w aplikacji: 36 [pewne].
+T1.18 · Spajanie tworzyw sztucznych
+Pytania: od 323 do 333. Liczba w aplikacji: 11 [pewne].
+Folder źródłowy: 0323-0333__T1.18__Spajanie tworzyw sztucznych
 
-baza_testownika_T1_18_779_789 Spajanie tworzyw sztucznych
-Pytania: od 779 do 789. Liczba w aplikacji: 11 [pewne].
+T1.19 · Procesy spajania wybranych materiałów
+Pytania: od 334 do 339. Liczba w aplikacji: 6 [pewne].
+Folder źródłowy: 0334-0339__T1.19__Procesy spajania wybranych materiałów
 
-baza_testownika_T1_19_672_677 Procesy spajania wybranych materiałów
-Pytania: od 672 do 677. Liczba w aplikacji: 6 [pewne].
+T2.0 · Materiały i ich właściwości spawalnicze
+Pytania: od 340 do 368. Liczba w aplikacji: 29 [pewne].
+Folder źródłowy: 0340-0368__T2.0__Materiały i ich właściwości spawalnicze
 
-baza_testownika_T2_0_1004_1037 Materiały i ich własności spawalnicze
-Pytania: od 1004 do 1037. Liczba w aplikacji: 34 [pewne].
+T2.1 · Projektowanie i wytwarzanie stali
+Pytania: od 369 do 371. Liczba w aplikacji: 3 [pewne].
+Folder źródłowy: 0369-0371__T2.1__Projektowanie i wytwarzanie stali
 
-baza_testownika_T2_1_594_597 Projektowanie i wytwarzanie stali
-Pytania: od 594 do 597. Liczba w aplikacji: 2 [pewne].
+T2.2 · Badania materiałów i złączy spawanych
+Pytania: od 372 do 494. Liczba w aplikacji: 123 [pewne].
+Folder źródłowy: 0372-0494__T2.2__Badania materiałów i złączy spawanych
 
-baza_testownika_T2_2_513_534 Badania materiałów i złączy spawanych
-Pytania: od 513 do 534. Liczba w aplikacji: 19 [pewne].
+T2.3 · Struktura i właściwości czystych metali
+Pytania: od 495 do 500. Liczba w aplikacji: 6 [pewne].
+Folder źródłowy: 0495-0500__T2.3__Struktura i właściwości czystych metali
 
-baza_testownika_T2_3_454_457 Struktura i własności czystych metali
-Pytania: od 454 do 457. Liczba w aplikacji: 4 [pewne].
+T2.4 · Stopy i wykresy fazowe
+Pytania: od 501 do 504. Liczba w aplikacji: 4 [pewne].
+Folder źródłowy: 0501-0504__T2.4__Stopy i wykresy fazowe
 
-baza_testownika_T2_4_478_481 Stopy i wykresy fazowe
-Pytania: od 478 do 481. Liczba w aplikacji: 2 [pewne].
+T2.5 · Stopy żelazo-węgiel
+Pytania: od 505 do 509. Liczba w aplikacji: 5 [pewne].
+Folder źródłowy: 0505-0509__T2.5__Stopy żelazo-węgiel
 
-baza_testownika_T2_5_508_512 Stopy żelazo-węgiel
-Pytania: od 508 do 512. Liczba w aplikacji: 5 [pewne].
+T2.6 · Obróbka cieplna materiału i złączy spawanych
+Pytania: od 510 do 535. Liczba w aplikacji: 26 [pewne].
+Folder źródłowy: 0510-0535__T2.6__Obróbka cieplna materiału i złączy spawanych
 
-baza_testownika_T2_6_678_699 Obróbka cieplna materiału podstawowego i złączy spawanych
-Pytania: od 678 do 699. Liczba w aplikacji: 22 [pewne].
+T2.8 · Stale niestopowe i węglowo-manganowe
+Pytania: od 536 do 554. Liczba w aplikacji: 19 [pewne].
+Folder źródłowy: 0536-0554__T2.8__Stale niestopowe i węglowo-manganowe
 
-baza_testownika_T2_8_613_634 Stale niestopowe ogólnego przeznaczenia i węglowo-manganowe
-Pytania: od 613 do 634. Liczba w aplikacji: 21 [pewne].
+T2.9 · Zjawisko pękania w stalach
+Pytania: od 555 do 585. Liczba w aplikacji: 31 [pewne].
+Folder źródłowy: 0555-0585__T2.9__Zjawisko pękania w stalach
 
-baza_testownika_T2_9_720_744 Zjawisko pękania w stalach
-Pytania: od 720 do 744. Liczba w aplikacji: 25 [pewne].
+T2.10 · Stale drobnoziarniste
+Pytania: od 586 do 602. Liczba w aplikacji: 17 [pewne].
+Folder źródłowy: 0586-0602__T2.10__Stale drobnoziarniste
 
-baza_testownika_T2_10_655_671 Stale drobnoziarniste
-Pytania: od 655 do 671. Liczba w aplikacji: 16 [pewne].
+T2.11 · Stale obrabiane termomechanicznie
+Pytania: od 603 do 611. Liczba w aplikacji: 9 [pewne].
+Folder źródłowy: 0603-0611__T2.11__Stale obrabiane termomechanicznie
 
-baza_testownika_T2_11_645_654 Stale obrobione termomechanicznie
-Pytania: od 645 do 654. Liczba w aplikacji: 10 [pewne].
+T2.13 · Stale do pracy w bardzo niskich temperaturach
+Pytania: od 612 do 619. Liczba w aplikacji: 8 [pewne].
+Folder źródłowy: 0612-0619__T2.13__Stale do pracy w bardzo niskich temperaturach
 
-baza_testownika_T2_13_635_644 Stale niskostopowe do pracy w bardzo niskich temperaturach
-Pytania: od 635 do 644. Liczba w aplikacji: 10 [pewne].
+T2.14 · Stale do pracy w podwyższonych temperaturach
+Pytania: od 620 do 627. Liczba w aplikacji: 8 [pewne].
+Folder źródłowy: 0620-0627__T2.14__Stale do pracy w podwyższonych temperaturach
 
-baza_testownika_T2_14_700_709 Stale do pracy w podwyższonych temperaturach
-Pytania: od 700 do 709. Liczba w aplikacji: 9 [pewne].
+T2.16 · Wprowadzenie do korozji
+Pytania: od 628 do 638. Liczba w aplikacji: 11 [pewne].
+Folder źródłowy: 0628-0638__T2.16__Wprowadzenie do korozji
 
-baza_testownika_T2_16_385_396 Wprowadzenie do korozji
-Pytania: od 385 do 396. Liczba w aplikacji: 12 [pewne].
+T2.17 · Wprowadzenie do trybologii
+Pytania: od 639 do 646. Liczba w aplikacji: 8 [pewne].
+Folder źródłowy: 0639-0646__T2.17__Wprowadzenie do trybologii
 
-baza_testownika_T2_17_790_797 Wprowadzenie do trybologii
-Pytania: od 790 do 797. Liczba w aplikacji: 8 [pewne].
+T2.18 · Powłoki ochronne
+Pytania: od 647 do 655. Liczba w aplikacji: 9 [pewne].
+Folder źródłowy: 0647-0655__T2.18__Powłoki ochronne
 
-baza_testownika_T2_18_798_806 Powłoki ochronne
-Pytania: od 798 do 806. Liczba w aplikacji: 9 [pewne].
+T2.19 · Stale odporne na pełzanie i żaroodporne
+Pytania: od 656 do 665. Liczba w aplikacji: 10 [pewne].
+Folder źródłowy: 0656-0665__T2.19__Stale odporne na pełzanie i żaroodporne
 
-baza_testownika_T2_19_710_719 Stale odporne na pełzanie i żaroodporne
-Pytania: od 710 do 719. Liczba w aplikacji: 10 [pewne].
+T2.20 · Staliwo i żeliwo
+Pytania: od 666 do 681. Liczba w aplikacji: 16 [pewne].
+Folder źródłowy: 0666-0681__T2.20__Staliwo i żeliwo
 
-baza_testownika_T2_20_817_835 Staliwo i żeliwo
-Pytania: od 817 do 835. Liczba w aplikacji: 19 [pewne].
+T2.21 · Miedź i stopy miedzi
+Pytania: od 682 do 721. Liczba w aplikacji: 40 [pewne].
+Folder źródłowy: 0682-0721__T2.21__Miedź i stopy miedzi
 
-baza_testownika_T2_21_836_875 Miedź i stopy miedzi
-Pytania: od 836 do 875. Liczba w aplikacji: 40 [pewne].
+T2.22 · Nikiel i stopy niklu
+Pytania: od 722 do 758. Liczba w aplikacji: 37 [pewne].
+Folder źródłowy: 0722-0758__T2.22__Nikiel i stopy niklu
 
-baza_testownika_T2_22_876_912 Nikiel i stopy niklu
-Pytania: od 876 do 912. Liczba w aplikacji: 37 [pewne].
+T2.23 · Aluminium i jego stopy
+Pytania: od 759 do 785. Liczba w aplikacji: 27 [pewne].
+Folder źródłowy: 0759-0785__T2.23__Aluminium i jego stopy
 
-baza_testownika_T2_23_913_940 Aluminium i jego stopy
-Pytania: od 913 do 940. Liczba w aplikacji: 28 [pewne].
+T2.26 · Badania metalograficzne
+Pytania: od 786 do 795. Liczba w aplikacji: 10 [pewne].
+Folder źródłowy: 0786-0795__T2.26__Badania metalograficzne
 
-baza_testownika_T2_26_535_538 Badania metalograficzne
-Pytania: od 535 do 538. Liczba w aplikacji: 4 [pewne].
+T3.0 · Projektowanie i konstruowanie
+Pytania: od 796 do 848. Liczba w aplikacji: 53 [pewne].
+Folder źródłowy: 0796-0848__T3.0__Projektowanie i konstruowanie
 
-baza_testownika_T3_0_1038_1088 Projektowanie i konstruowanie
-Pytania: od 1038 do 1088. Liczba w aplikacji: 51 [pewne].
+T3.5 · Wprowadzenie do mechaniki pękania
+Pytania: od 849 do 873. Liczba w aplikacji: 25 [pewne].
+Folder źródłowy: 0849-0873__T3.5__Wprowadzenie do mechaniki pękania
 
-baza_testownika_T3_5_941_962 Wprowadzenie do mechaniki pękania
-Pytania: od 941 do 962. Liczba w aplikacji: 22 [pewne].
+T4.0 · Produkcja, kontrola jakości i zastosowanie wyrobów spawanych
+Pytania: od 874 do 930. Liczba w aplikacji: 57 [pewne].
+Folder źródłowy: 0874-0930__T4.0__Produkcja, kontrola jakości i zastosowanie wyrobów spawanych
 
-baza_testownika_T4_0_1089_1131 Produkcja i zastosowanie wyrobów spawanych
-Pytania: od 1089 do 1131. Liczba w aplikacji: 43 [pewne].
+T4.9 · Spawanie w naprawach
+Pytania: od 931 do 950. Liczba w aplikacji: 20 [pewne].
+Folder źródłowy: 0931-0950__T4.9__Spawanie w naprawach
 
-baza_testownika_T4_9_963_984 Spawanie w naprawach
-Pytania: od 963 do 984. Liczba w aplikacji: 22 [pewne].
+Egzamin pośredni
+Pytania: od 951 do 1132. Liczba w aplikacji: 182 [pewne].
+Folder źródłowy: 0951-1132__EGZAMIN_POSREDNI

@@ -1,4 +1,4 @@
-import {STORAGE_KEY, PASS_THRESHOLD, filterQuestions, topicFor, shuffle, weightedPractice, resultFor, emptySaved, validateSaved, remainingSeconds, examSettings, SCORING_VERSION, scoreAnswer, scoreSession, historyResult} from './core.mjs';
+import {STORAGE_KEY, LEGACY_STORAGE_KEY, PASS_THRESHOLD, filterQuestions, topicFor, shuffle, weightedPractice, resultFor, emptySaved, validateSaved, remainingSeconds, examSettings, SCORING_VERSION, scoreAnswer, scoreSession, historyResult} from './core.mjs';
 
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => {
@@ -14,7 +14,7 @@ const modeNames = {learn: 'Nauka', exam: 'Egzamin', all: 'Po kolei', smart: 'Int
 let DB = [], TOPICS = [], selectedTopics = new Set(), session = null, pendingImport = null, toastTimer;
 let saved = emptySaved(), loadWarning = '';
 try {
-  const raw = localStorage.getItem(STORAGE_KEY);
+  const raw = localStorage.getItem(STORAGE_KEY) ?? localStorage.getItem(LEGACY_STORAGE_KEY);
   if (raw) saved = validateSaved(JSON.parse(raw));
 } catch (e) {
   loadWarning = 'Nie udało się odczytać wcześniejszych postępów. Nie usunięto zapisanych danych.';
@@ -333,7 +333,7 @@ function renderStats() {
   }
 }
 $('exportProgress').onclick = () => {
-  const data = {app: 'testownik-iwic-e', format: 2, exportedAt: new Date().toISOString(), saved};
+  const data = {app: 'testownik-iwic-e', format: 3, exportedAt: new Date().toISOString(), saved};
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], {type: 'application/json'}));
   const anchor = el('a'); anchor.href = url; anchor.download = `testownik-postepy-${new Date().toISOString().slice(0, 10)}.json`;
   anchor.click(); setTimeout(() => URL.revokeObjectURL(url), 30000);
